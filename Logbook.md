@@ -1,3 +1,27 @@
+# Week 44 - 8  November
+
+**Place:** 
+
+in beer machine room 
+
+**Point in time:** 
+
+12:00 - 16:00
+
+**Presence:** 
+
+ Jakub, Alexander, Hudayfa, Oguz & Farhiya.
+
+**What was made?:** 
+
+The group is once again testing the beer maching. We've also started to analyze the project
+
+
+
+***
+
+
+
 
 # Week 44 - 5  November
 
