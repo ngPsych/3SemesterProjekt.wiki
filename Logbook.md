@@ -1,4 +1,32 @@
-# Week 44 - 8  November
+
+# Week 45 - 11  November
+
+**Place:** 
+
+Meeting Room close to Kamrul's office
+
+**Point in time:** 
+
+12:00 - 13:45
+
+**Presence:** 
+
+ Jakub, Alexander, Hudayfa, Oguz & Farhiya.
+
+**What was made?:** 
+
+Supervisor meeting
+The supervisor Kamrul, presented the guidelines for the submission of report. 
+
+**Until next time:** 
+
+The group will research REST API
+
+
+***
+
+
+# Week 45 - 8  November
 
 **Place:** 
 
