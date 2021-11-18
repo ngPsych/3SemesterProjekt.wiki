@@ -1,3 +1,30 @@
+# Week 46 - 18  November
+
+**Place:** 
+
+Library
+
+**Point in time:** 
+
+10:00 - 12:00
+
+**Presence:** 
+
+ Jakub, Alexander, Oguz & Farhiya (Hudayfa online on Discord).
+
+**What was made?:** 
+
+Group work
+Adding docker to the project
+
+**Until next time:** 
+
+
+
+
+***
+
+
 # Week 46 - 15  November
 
 **Place:** 
