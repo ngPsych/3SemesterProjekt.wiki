@@ -1,3 +1,30 @@
+# Week 46 - 15  November
+
+**Place:** 
+
+Ø30-508a-2
+
+**Point in time:** 
+
+12:00 - 16:00
+
+**Presence:** 
+
+ Jakub, Alexander, Hudayfa, Oguz & Farhiya.
+
+**What was made?:** 
+
+Group work
+Working with adding REST API to the projekt
+
+**Until next time:** 
+
+S
+
+
+***
+
+
 
 # Week 45 - 11  November
 
